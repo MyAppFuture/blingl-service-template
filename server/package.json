@@ -1,0 +1,28 @@
+{
+"name": "blingl-service-template",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "node --env-file=../.env node_modules/.bin/drizzle-kit migrate",
+    "db:studio": "node --env-file=../.env node_modules/.bin/drizzle-kit studio",
+    "db:drop": "drizzle-kit drop",
+    "db:seed": "node --env-file=../.env db/seed.js"
+  },
+  "dependencies": {
+    "@fastify/websocket": "^11.0.0",
+    "dotenv": "^17.4.2",
+    "drizzle-orm": "^0.45.2",
+    "fastify": "^5.0.0",
+    "ioredis": "^5.4.0",
+    "jose": "^6.2.2",
+    "pg": "^8.20.0",
+    "pino-pretty": "^11.2.0"
+  },
+  "devDependencies": {
+    "drizzle-kit": "^0.31.10"
+  }
+}
